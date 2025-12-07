@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copy-Paste Helper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 Copy-Paste Helper</h1>
+            <p class="subtitle">Clipboard API Demo</p>
+        </header>
+
+        <main>
+            <div class="textarea-container">
+                <label for="textArea">Your Text:</label>
+                <textarea 
+                    id="textArea" 
+                    placeholder="Type or paste your text here..."
+                    rows="10"
+                ></textarea>
+            </div>
+
+            <div class="button-group">
+                <button id="copyBtn" class="btn btn-primary">
+                    📄 Copy Text
+                </button>
+                <button id="pasteBtn" class="btn btn-secondary">
+                    📥 Paste Text
+                </button>
+            </div>
+
+            <div id="statusMessage" class="status-message" aria-live="polite"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
